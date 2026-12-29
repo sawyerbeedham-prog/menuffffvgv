@@ -1,0 +1,8 @@
+start-money: 1000
+rtp-radius: 5000
+# buy prices in /shop
+shop: { COOKED_BEEF: 10, OAK_LOG: 8, STONE: 4, IRON_INGOT: 60, ENDER_PEARL: 100, GOLDEN_APPLE: 250, OBSIDIAN: 80, TOTEM_OF_UNDYING: 15000 }
+# prices in shards
+shardshop: { EXPERIENCE_BOTTLE: 1, DIAMOND: 30, NETHERITE_INGOT: 500, ELYTRA: 2000 }
+# what /sell pays per item (keep below shop prices)
+worth: { COBBLESTONE: 1, STONE: 2, OAK_LOG: 3, IRON_INGOT: 20, GOLD_INGOT: 25, DIAMOND: 150, COOKED_BEEF: 3, BONE: 5, GUNPOWDER: 8, ROTTEN_FLESH: 1, NETHERITE_INGOT: 4000 }

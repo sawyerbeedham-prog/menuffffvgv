@@ -1,0 +1,31 @@
+name: SurvivalCore
+version: '1.0'
+main: me.smp.SurvivalCore
+api-version: '26.2'
+commands:
+  bal: {}
+  pay: {}
+  baltop: {}
+  shards: {}
+  shop: {}
+  shardshop: {}
+  sell: {}
+  worth: {}
+  ah: {}
+  order: {}
+  orders: {}
+  claim: {}
+  sethome: {}
+  home: {}
+  delhome: {}
+  spawn: {}
+  setspawn: { permission: core.admin }
+  afk: {}
+  setafk: { permission: core.admin }
+  rtp: {}
+  tpa: {}
+  tpaccept: {}
+  bounty: {}
+  stats: {}
+permissions:
+  core.admin: { default: op }
